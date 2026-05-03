@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/analyze/:path*", "destination": "https://YOUR_RAILWAY_BACKEND_URL/analyze/:path*" }
+  ]
+}
